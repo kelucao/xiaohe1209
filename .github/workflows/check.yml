@@ -33,7 +33,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  check:
+  check:"https://xiaohe1209.luke261209.ccwu.cc/check?sstp=vpn:vpn@"
     runs-on: ubuntu-latest
     timeout-minutes: 30
     environment:
