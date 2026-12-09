@@ -36,11 +36,12 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  check:"https://xiaohe1209.luke261209.ccwu.cc/check?sstp=vpn:vpn@"
+  check:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     environment:
       name: github-pages
+    
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout
